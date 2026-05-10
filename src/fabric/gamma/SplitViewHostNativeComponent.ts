@@ -15,11 +15,11 @@ type DisplayModeWillChangeEvent = {
   nextDisplayMode: string;
 };
 
-type SplitViewDisplayModeButtonVisibility = 'always' | 'automatic' | 'never';
+type SplitViewDisplayModeButtonVisibility = string;
 
-type SplitViewSplitBehavior = 'automatic' | 'displace' | 'overlay' | 'tile';
+type SplitViewSplitBehavior = string;
 
-type SplitViewPrimaryEdge = 'leading' | 'trailing';
+type SplitViewPrimaryEdge = string;
 
 type SplitViewDisplayMode =
   | 'automatic'
@@ -41,7 +41,7 @@ type SplitViewOrientation =
   | 'landscapeLeft'
   | 'landscapeRight';
 
-type SplitViewPrimaryBackgroundStyle = 'default' | 'none' | 'sidebar';
+type SplitViewPrimaryBackgroundStyle = string;
 
 type SplitViewTopColumnForCollapsing =
   | 'default'

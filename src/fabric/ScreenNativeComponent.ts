@@ -55,13 +55,13 @@ type StackAnimation =
   | 'ios_from_right'
   | 'ios_from_left';
 
-type SwipeDirection = 'vertical' | 'horizontal';
+type SwipeDirection = string;
 
-type ReplaceAnimation = 'pop' | 'push';
+type ReplaceAnimation = string;
 
-type ScrollEdgeEffect = 'automatic' | 'hard' | 'soft' | 'hidden';
+type ScrollEdgeEffect = string;
 
-type OptionalBoolean = 'undefined' | 'false' | 'true';
+type OptionalBoolean = string;
 
 export interface NativeProps extends ViewProps {
   onAppear?: CT.DirectEventHandler<ScreenEvent>;

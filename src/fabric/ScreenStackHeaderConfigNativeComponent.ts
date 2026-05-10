@@ -3,7 +3,7 @@
 import { codegenNativeComponent } from 'react-native';
 import type { CodegenTypes as CT, ViewProps, ColorValue } from 'react-native';
 
-type DirectionType = 'rtl' | 'ltr';
+type DirectionType = string;
 
 // eslint-disable-next-line @typescript-eslint/ban-types
 type OnAttachedEvent = Readonly<{}>;
@@ -13,7 +13,7 @@ type OnDetachedEvent = Readonly<{}>;
 type OnPressHeaderBarButtonItemEvent = Readonly<{ buttonId: string }>;
 type OnPressHeaderBarButtonMenuItemEvent = Readonly<{ menuId: string }>;
 
-type BackButtonDisplayMode = 'minimal' | 'default' | 'generic';
+type BackButtonDisplayMode = string;
 
 type BlurEffect =
   | 'none'
@@ -38,7 +38,7 @@ type BlurEffect =
   | 'systemThickMaterialDark'
   | 'systemChromeMaterialDark';
 
-type UserInterfaceStyle = 'unspecified' | 'light' | 'dark';
+type UserInterfaceStyle = string;
 
 export interface NativeProps extends ViewProps {
   onAttached?: CT.DirectEventHandler<OnAttachedEvent>;

@@ -10,7 +10,7 @@ type OnDismissEventPayload = Readonly<{
   isNativeDismiss: boolean;
 }>;
 
-type ActivityMode = 'detached' | 'attached';
+type ActivityMode = string;
 
 export interface NativeProps extends ViewProps {
   // Control

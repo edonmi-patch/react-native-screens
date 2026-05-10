@@ -12,7 +12,7 @@ import type {
 import { UnsafeMixed } from './codegenUtils';
 
 // iOS-specific: SFSymbol, image as a template usage
-export type IconType = 'image' | 'template' | 'sfSymbol' | 'xcasset';
+export type IconType = string;
 
 // eslint-disable-next-line @typescript-eslint/ban-types
 type GenericEmptyEvent = Readonly<{}>;
@@ -103,9 +103,9 @@ type SystemItem =
   | 'search'
   | 'topRated';
 
-type ScrollEdgeEffect = 'automatic' | 'hard' | 'soft' | 'hidden';
+type ScrollEdgeEffect = string;
 
-type UserInterfaceStyle = 'unspecified' | 'light' | 'dark';
+type UserInterfaceStyle = string;
 
 export interface NativeProps extends ViewProps {
   // Events

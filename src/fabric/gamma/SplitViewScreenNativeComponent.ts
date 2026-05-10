@@ -6,7 +6,7 @@ import { codegenNativeComponent } from 'react-native';
 // eslint-disable-next-line @typescript-eslint/ban-types
 type GenericEmptyEvent = Readonly<{}>;
 
-type SplitViewScreenColumnType = 'column' | 'inspector';
+type SplitViewScreenColumnType = string;
 
 interface NativeProps extends ViewProps {
   // Config

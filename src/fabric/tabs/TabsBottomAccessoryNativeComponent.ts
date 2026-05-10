@@ -4,7 +4,7 @@ import { codegenNativeComponent } from 'react-native';
 import type { CodegenTypes as CT, ViewProps } from 'react-native';
 
 type EnvironmentChangeEvent = {
-  environment: 'regular' | 'inline';
+  environment: string;
 };
 
 export interface NativeProps extends ViewProps {

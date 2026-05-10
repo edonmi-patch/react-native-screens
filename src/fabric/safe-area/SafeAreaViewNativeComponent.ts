@@ -4,7 +4,7 @@
 import { codegenNativeComponent } from 'react-native';
 import type { CodegenTypes as CT, ViewProps } from 'react-native';
 
-type InsetType = 'all' | 'system' | 'interface';
+type InsetType = string;
 
 export interface NativeProps extends ViewProps {
   edges?: Readonly<{

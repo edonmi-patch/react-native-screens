@@ -27,7 +27,7 @@ type TabBarMinimizeBehavior =
   | 'onScrollDown'
   | 'onScrollUp';
 
-type TabBarControllerMode = 'automatic' | 'tabBar' | 'tabSidebar';
+type TabBarControllerMode = string;
 
 export interface NativeProps extends ViewProps {
   // Events

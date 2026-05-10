@@ -34,7 +34,7 @@ type AutoCapitalizeType =
   | 'sentences'
   | 'characters';
 
-type OptionalBoolean = 'undefined' | 'false' | 'true';
+type OptionalBoolean = string;
 
 export interface NativeProps extends ViewProps {
   onSearchFocus?: CT.DirectEventHandler<SearchBarEvent> | null;

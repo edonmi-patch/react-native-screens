@@ -3,7 +3,7 @@
 import { codegenNativeComponent } from 'react-native';
 import type { CodegenTypes as CT, ViewProps } from 'react-native';
 
-type BottomAccessoryEnvironment = 'regular' | 'inline';
+type BottomAccessoryEnvironment = string;
 
 export interface NativeProps extends ViewProps {
   environment?: CT.WithDefault<BottomAccessoryEnvironment, 'regular'>;
