@@ -33,27 +33,10 @@ type GestureResponseDistanceType = Readonly<{
 }>;
 
 type StackPresentation =
-  | 'push'
-  | 'modal'
-  | 'transparentModal'
-  | 'fullScreenModal'
-  | 'formSheet'
-  | 'pageSheet'
-  | 'containedModal'
-  | 'containedTransparentModal';
+  string;
 
 type StackAnimation =
-  | 'default'
-  | 'flip'
-  | 'simple_push'
-  | 'none'
-  | 'fade'
-  | 'slide_from_right'
-  | 'slide_from_left'
-  | 'slide_from_bottom'
-  | 'fade_from_bottom'
-  | 'ios_from_right'
-  | 'ios_from_left';
+  string;
 
 type SwipeDirection = string;
 

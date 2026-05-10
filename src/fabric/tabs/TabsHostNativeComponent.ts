@@ -16,16 +16,10 @@ type NativeFocusChangeEvent = {
 };
 
 type TabBarItemLabelVisibilityMode =
-  | 'auto'
-  | 'selected'
-  | 'labeled'
-  | 'unlabeled';
+  string;
 
 type TabBarMinimizeBehavior =
-  | 'automatic'
-  | 'never'
-  | 'onScrollDown'
-  | 'onScrollUp';
+  string;
 
 type TabBarControllerMode = string;
 

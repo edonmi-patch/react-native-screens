@@ -4,12 +4,7 @@ import { codegenNativeComponent } from 'react-native';
 import type { CodegenTypes as CT, ViewProps } from 'react-native';
 
 export type HeaderSubviewTypes =
-  | 'back'
-  | 'right'
-  | 'left'
-  | 'title'
-  | 'center'
-  | 'searchBar';
+  string;
 
 export interface NativeProps extends ViewProps {
   type?: CT.WithDefault<HeaderSubviewTypes, 'left'>;

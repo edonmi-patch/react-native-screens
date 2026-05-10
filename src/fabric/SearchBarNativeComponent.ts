@@ -19,20 +19,10 @@ export type ChangeTextEvent = Readonly<{
   text?: string;
 }>;
 
-type SearchBarPlacement =
-  | 'automatic'
-  | 'inline' // deprecated starting from iOS 26
-  | 'stacked'
-  | 'integrated'
-  | 'integratedButton'
-  | 'integratedCentered';
+type SearchBarPlacement = string;
 
 type AutoCapitalizeType =
-  | 'systemDefault'
-  | 'none'
-  | 'words'
-  | 'sentences'
-  | 'characters';
+  string;
 
 type OptionalBoolean = string;
 

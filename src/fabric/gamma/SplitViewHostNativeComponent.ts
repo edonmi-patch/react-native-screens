@@ -22,32 +22,15 @@ type SplitViewSplitBehavior = string;
 type SplitViewPrimaryEdge = string;
 
 type SplitViewDisplayMode =
-  | 'automatic'
-  | 'secondaryOnly'
-  | 'oneBesideSecondary'
-  | 'oneOverSecondary'
-  | 'twoBesideSecondary'
-  | 'twoOverSecondary'
-  | 'twoDisplaceSecondary';
+  string;
 
 type SplitViewOrientation =
-  | 'inherit'
-  | 'all'
-  | 'allButUpsideDown'
-  | 'portrait'
-  | 'portraitUp'
-  | 'portraitDown'
-  | 'landscape'
-  | 'landscapeLeft'
-  | 'landscapeRight';
+  string;
 
 type SplitViewPrimaryBackgroundStyle = string;
 
 type SplitViewTopColumnForCollapsing =
-  | 'default'
-  | 'primary'
-  | 'supplementary'
-  | 'secondary';
+  string;
 
 interface ColumnMetrics {
   minimumPrimaryColumnWidth?: CT.WithDefault<CT.Float, -1.0>;

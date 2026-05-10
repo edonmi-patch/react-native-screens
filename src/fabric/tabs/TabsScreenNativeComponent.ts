@@ -54,54 +54,13 @@ export type Appearance = {
 };
 
 type BlurEffect =
-  | 'none'
-  | 'systemDefault'
-  | 'extraLight'
-  | 'light'
-  | 'dark'
-  | 'regular'
-  | 'prominent'
-  | 'systemUltraThinMaterial'
-  | 'systemThinMaterial'
-  | 'systemMaterial'
-  | 'systemThickMaterial'
-  | 'systemChromeMaterial'
-  | 'systemUltraThinMaterialLight'
-  | 'systemThinMaterialLight'
-  | 'systemMaterialLight'
-  | 'systemThickMaterialLight'
-  | 'systemChromeMaterialLight'
-  | 'systemUltraThinMaterialDark'
-  | 'systemThinMaterialDark'
-  | 'systemMaterialDark'
-  | 'systemThickMaterialDark'
-  | 'systemChromeMaterialDark';
+  string;
 
 type Orientation =
-  | 'inherit'
-  | 'all'
-  | 'allButUpsideDown'
-  | 'portrait'
-  | 'portraitUp'
-  | 'portraitDown'
-  | 'landscape'
-  | 'landscapeLeft'
-  | 'landscapeRight';
+  string;
 
 type SystemItem =
-  | 'none'
-  | 'bookmarks'
-  | 'contacts'
-  | 'downloads'
-  | 'favorites'
-  | 'featured'
-  | 'history'
-  | 'more'
-  | 'mostRecent'
-  | 'mostViewed'
-  | 'recents'
-  | 'search'
-  | 'topRated';
+  string;
 
 type ScrollEdgeEffect = string;
 
